@@ -24,6 +24,10 @@
     "accessBitmaps": {
       "$ref": "./ContentItemAccessBitmaps.json",
       "description": "Access bitmaps for different functionalities."
+    },
+    "userAccessRights": {
+      "$ref": "./ContentItemUserAccessRights.json",
+      "description": "Effective access rights of the currently authenticated user for this content item."
     }
   },
   "required": ["dataDomain", "copyright"]
