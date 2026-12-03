@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2019-09/schema",
+  "type": "object",
+  "description": "Effective access rights of the currently authenticated user for a content item.",
+  "properties": {
+    "explore": {
+      "type": "boolean",
+      "description": "Whether the current user can explore this content item (metadata and search results context) in the web application."
+    },
+    "getTranscript": {
+      "type": "boolean",
+      "description": "Whether the current user can download the transcript (title and content) of this content item."
+    },
+    "getImages": {
+      "type": "boolean",
+      "description": "Whether the current user can download the images (facsimile, IIIF thumbnails and regions) of this content item."
+    }
+  },
+  "required": ["explore", "getTranscript", "getImages"],
+  "additionalProperties": false
+}
