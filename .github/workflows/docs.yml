@@ -34,7 +34,7 @@ jobs:
         run: npm install -g @adobe/jsonschema2md markdownlint-cli
 
       - name: Install Python package
-        run: pip install .
+        run: pip install -e ".[test]"
 
       - name: Install pandoc
         run: sudo apt-get update && sudo apt-get install -y pandoc
