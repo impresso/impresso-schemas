@@ -82,7 +82,13 @@
           "type": "null"
         }
       ],
-      "description": "Estimated OCR quality, between 0 and 1. May be null if there is no text or not enough text to compute an estimate."
+      "description": "Estimated text quality score between 0 (poor) and 1 (excellent), used for OCR as well as ASR/VLM transcripts. May be null if there is no text or not enough text to compute an estimate. See `consolidated_ocrqa_method` for how the score was produced (defaults to `unigram` when omitted)."
+    },
+    "consolidated_ocrqa_method": {
+      "type": "string",
+      "enum": ["unigram", "llm"],
+      "default": "unigram",
+      "description": "Method used to compute `consolidated_ocrqa`. `unigram` denotes Bloom-filter unigram lexicon coverage (typically for print OCR); `llm` denotes reference-free causal language model perplexity / bits-per-byte scoring (typically for ASR transcripts or VLM outputs). When omitted on consolidated records, consumers should assume `unigram`."
     },
     "lg_original": {
       "type": ["string", "null"],
