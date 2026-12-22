@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2019-09/schema",
+  "title": "Quota State Response",
+  "description": "Unique content items quota of the authenticated user in the current time window. Only the `enabled` property is present when the quota is not enforced.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "enabled": {
+      "type": "boolean",
+      "description": "Whether the quota is enforced."
+    },
+    "quota": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Maximum number of unique content items whose transcript can be accessed in the time window."
+    },
+    "used": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Number of unique content items counted in the current time window."
+    },
+    "remaining": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Number of unique content items that can still be accessed in the current time window."
+    },
+    "percentageUsed": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Percentage of the quota used."
+    },
+    "windowDays": {
+      "type": "number",
+      "description": "Length of the time window in days."
+    },
+    "secondsUntilReset": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Seconds until the current time window ends and the quota is reset."
+    }
+  },
+  "required": ["enabled"]
+}
