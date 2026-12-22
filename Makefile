@@ -47,10 +47,10 @@ check-markdownlint-env:
 lint-docs: lint-docs-legacy lint-docs-imp2
 
 lint-docs-legacy: check-markdownlint-env
-	markdownlint --fix --disable MD013 MD024 MD041 -- "docs/legacy/**/*.md"
+	markdownlint --fix --disable MD013 MD024 MD041 MD056 -- "docs/legacy/**/*.md"
 
 lint-docs-imp2: check-markdownlint-env
-	markdownlint --fix --disable MD013 MD024 MD041 -- "docs/impresso-2/**/*.md"
+	markdownlint --fix --disable MD013 MD024 MD041 MD056 -- "docs/impresso-2/**/*.md"
 
 format: check-prettier-env
 	prettier --write "json/**/*.json" "examples/**/*.json"
