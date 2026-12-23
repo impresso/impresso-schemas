@@ -368,3 +368,13 @@ fragment:
 - Issue creation failed: GitHub connector returned HTTP 403 (resource not accessible by integration); local GitHub CLI reports an invalid token. No issue was created.
 - Saved the complete issue draft at /tmp/impresso-schema-release-issue.md for submission after authentication is restored. No schema or packaging changes; tests not applicable.
 
+
+## 2026-12-23 — External resources in the public Wikidata schemas (branch `codex/wikidata-external-resources`)
+
+- Added optional `hdsId` and `wikipedia` to `WikidataItem`, `WikidataLocation` and `WikidataPerson`.
+  Requested in review of impresso-middle-layer#818. The article object is inlined, because a shared
+  `$ref` makes the middle layer's type generator emit clashing interface names.
+- Both fields are optional, so existing responses stay valid.
+- Legacy and Impresso 2 tests pass, and Prettier is clean on the changed files. The public API schemas
+  have no entries in `tests/test_schema_examples.py`; valid and invalid samples were checked by hand.
+- Remaining: once this is merged into `dev`, point the middle layer's submodule at the merged commit.

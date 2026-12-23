@@ -33,6 +33,28 @@
         }
       }
     },
+    "hdsId": {
+      "type": "string",
+      "description": "Identifier of the person in the Historical Dictionary of Switzerland (Wikidata property P902), including leading zeros",
+      "pattern": "^[0-9]{6}$"
+    },
+    "wikipedia": {
+      "type": "object",
+      "description": "The Wikipedia article about the person, in the first available language of English, French and German",
+      "additionalProperties": false,
+      "properties": {
+        "language": {
+          "type": "string",
+          "description": "Language edition of Wikipedia the article belongs to",
+          "enum": ["en", "fr", "de"]
+        },
+        "title": {
+          "type": "string",
+          "description": "Title of the article, as given by the Wikidata sitelink"
+        }
+      },
+      "required": ["language", "title"]
+    },
     "birthDate": {
       "type": "string",
       "description": "The birth date of the person",
