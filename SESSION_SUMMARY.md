@@ -378,3 +378,12 @@ fragment:
 - Legacy and Impresso 2 tests pass, and Prettier is clean on the changed files. The public API schemas
   have no entries in `tests/test_schema_examples.py`; valid and invalid samples were checked by hand.
 - Remaining: once this is merged into `dev`, point the middle layer's submodule at the merged commit.
+
+## 2026-12-23 — Name of the `not_image` class (branch `codex/non-image-region`)
+
+- Renamed the title of `not_image` in `image-typology-v2-class.l0.v1` from "Not an image" to
+  "Non-image region" and updated its description, as proposed in impresso-frontend#2045. The value
+  `not_image` is unchanged, so existing data stays valid.
+- Legacy and Impresso 2 tests pass, and Prettier is clean on the changed schema.
+- Remaining: point the middle layer's submodule at the merged commit. Its generated type `NotAnImage`
+  becomes `NonImageRegion`.
