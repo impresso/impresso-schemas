@@ -57,6 +57,13 @@
       },
       "description": "Region coordinates (rc) in plain text format with page and coordinate information"
     },
+    "lc_plains": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Line coordinates (lc) in plain text format, one JSON string per page with the page ID (`pid`) and the boxes (`c`). The boxes have the same order as the line boundaries in `lb_plain`."
+    },
     "lb_plain": {
       "type": "string",
       "description": "Line boundaries (lb) in plain text format"

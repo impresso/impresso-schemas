@@ -26,6 +26,19 @@
         }
       }
     },
+    "lineCoordinates": {
+      "type": "array",
+      "description": "List of line coordinates. The lines of all pages together have the same order as the line breaks of the content item. Empty if the line coordinates are not known.",
+      "items": {
+        "type": "array",
+        "description": "Line coordinates as an array: [x, y, w, h].",
+        "minItems": 4,
+        "maxItems": 4,
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
     "iiif": {
       "$ref": "./ContentItemPageIIIF.json"
     }
