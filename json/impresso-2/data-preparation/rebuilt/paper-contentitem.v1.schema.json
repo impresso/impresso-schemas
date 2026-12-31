@@ -200,6 +200,19 @@
               }
             }
           },
+          "l": {
+            "description": "List of line coordinates, one per line break: the boxes of all pages together have the same order and number as the offsets in 'lb'.",
+            "type": "array",
+            "items": {
+              "description": "Coordinates of line relative to page.",
+              "type": "array",
+              "maxItems": 4,
+              "minItems": 4,
+              "items": {
+                "type": "integer"
+              }
+            }
+          },
           "r": {
             "description": "List of region coordinates.",
             "type": "array",
