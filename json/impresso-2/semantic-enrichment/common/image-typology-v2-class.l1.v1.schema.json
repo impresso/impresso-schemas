@@ -7,12 +7,12 @@
   "oneOf": [
     {
       "const": "photograph",
-      "title": "Photograph",
+      "title": "Photographic",
       "description": "A visual content reproduced from a photograph."
     },
     {
       "const": "not_photograph",
-      "title": "Not a photograph",
+      "title": "Non-photographic",
       "description": "A visual content reproduced using a technique other than photography."
     },
     {

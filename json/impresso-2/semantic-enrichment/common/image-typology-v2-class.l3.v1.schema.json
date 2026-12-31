@@ -7,7 +7,7 @@
   "oneOf": [
     {
       "const": "caricature_humoristic_drawing",
-      "title": "Caricature or Editorial cartoon or Humoristic drawing",
+      "title": "Caricature, editorial cartoon or humoristic drawing",
       "description": "A single humorous, satirical, or exaggerated drawing, including editorial cartoons and caricatures."
     },
     {
@@ -27,17 +27,17 @@
     },
     {
       "const": "human_rep_fashion_visual",
-      "title": "Human representations - Fashion visual",
+      "title": "Fashion image",
       "description": "A depiction focused on clothing, accessories, or fashion trends, including fashion sketches and photographs of models."
     },
     {
       "const": "human_rep_portrait",
-      "title": "Human representations - Portrait",
+      "title": "Portrait",
       "description": "A close-up depiction centred on an individual person, including formal portraits, profiles, and artistic renderings."
     },
     {
       "const": "human_rep_scene",
-      "title": "Human representations - Scene",
+      "title": "Scene with people",
       "description": "A depiction of people interacting, undertaking activities, or forming part of a larger scene or crowd."
     },
     {
@@ -47,27 +47,27 @@
     },
     {
       "const": "map_geological",
-      "title": "Map - Geological map",
+      "title": "Geological map",
       "description": "A map showing rock formations or geological features, such as faults, folds, and geological units."
     },
     {
       "const": "map_geopolitical",
-      "title": "Map - Geopolitical map",
+      "title": "Geopolitical map",
       "description": "A map emphasizing territorial boundaries, political divisions, and place names."
     },
     {
       "const": "map_physical_or_roadmap",
-      "title": "Map - Physical map or Roadmap",
+      "title": "Physical map or roadmap",
       "description": "A physical map showing natural features or a roadmap showing transport routes and networks."
     },
     {
       "const": "map_plan",
-      "title": "Map - Plan",
+      "title": "Plan of a place or building",
       "description": "A detailed, scaled plan of a specific place, building, district, or infrastructure layout."
     },
     {
       "const": "map_weather",
-      "title": "Map - Weather map",
+      "title": "Weather map",
       "description": "A map depicting meteorological conditions, such as temperature, precipitation, cloud cover, wind, or atmospheric pressure."
     },
     {
@@ -82,7 +82,7 @@
     },
     {
       "const": "ornament_illustrated_title",
-      "title": "Ornament or Illustrated Title",
+      "title": "Ornament or illustrated title",
       "description": "An ornamental or illustrated section title, potentially combining decorative lettering, figurative elements, or abstract embellishment."
     },
     {
@@ -92,7 +92,7 @@
     },
     {
       "const": "scenery_landscape",
-      "title": "Scenery or Landscape",
+      "title": "Scenery or landscape",
       "description": "A depiction of a natural landscape, cityscape, or environmental scene in which people are not the main subject."
     },
     {

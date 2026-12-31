@@ -387,3 +387,13 @@ fragment:
 - Legacy and Impresso 2 tests pass, and Prettier is clean on the changed schema.
 - Remaining: point the middle layer's submodule at the merged commit. Its generated type `NotAnImage`
   becomes `NonImageRegion`.
+
+## 2026-12-31 — Names of the image classes (branch `codex/image-category-names`)
+
+- Changed titles in `image-typology-v2-class.l0`, `l1` and `l3` to names that can be read on their own,
+  as agreed in impresso-frontend#2262, for example "Scene with people" for `human_rep_scene`. The values
+  are unchanged, so existing data stays valid.
+- Added the optional `imageTypeValues` to the public `Image` entity: the stored values behind the labels
+  in `imageTypes`. Existing responses stay valid.
+- Remaining: point the middle layer's submodule at the merged commit, regenerate its types and let it read
+  the titles of all four levels.

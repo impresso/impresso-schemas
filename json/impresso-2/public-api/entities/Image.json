@@ -55,6 +55,29 @@
       },
       "additionalProperties": false
     },
+    "imageTypeValues": {
+      "type": "object",
+      "description": "The stored classification values behind the labels in `imageTypes`. Unlike the labels, they do not change when a class is renamed.",
+      "properties": {
+        "visualContent": {
+          "type": "string",
+          "description": "Stored value of `imageTypes.visualContent`, such as `not_image`."
+        },
+        "technique": {
+          "type": "string",
+          "description": "Stored value of `imageTypes.technique`, such as `not_photograph`."
+        },
+        "communicationGoal": {
+          "type": "string",
+          "description": "Stored value of `imageTypes.communicationGoal`, such as `decorative`."
+        },
+        "visualContentType": {
+          "type": "string",
+          "description": "Stored value of `imageTypes.visualContentType`, such as `human_rep_scene`."
+        }
+      },
+      "additionalProperties": false
+    },
     "mediaSourceRef": {
       "type": "object",
       "properties": {
